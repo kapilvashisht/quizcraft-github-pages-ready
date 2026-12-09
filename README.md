@@ -1,0 +1,1 @@
+# quizcraft-github-pages-ready
